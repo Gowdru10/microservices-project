@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "course": "Computer Science"
+  },
+  {
+    "id": 2,
+    "course": "Mechanical Engineering"
+  },
+  {
+    "id": 3,
+    "course": "Electronics"
+  }
+]

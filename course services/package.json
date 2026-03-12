@@ -1,0 +1,14 @@
+{
+  "name": "course-service",
+  "version": "1.0.0",
+  "description": "Course Microservice",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Bharath",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
